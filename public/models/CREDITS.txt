@@ -1,0 +1,5 @@
+"Car Concept" — Khronos glTF Sample Assets (Eric Chadwick / DGG), base: "Free Concept Car 004" (CC0) par Unity Fan.
+Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Modifications : textures réduites, compression Draco, vitres simplifiées.
+Les logos Khronos sont des marques exclues de cette licence.
